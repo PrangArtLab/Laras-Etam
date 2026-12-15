@@ -1,0 +1,703 @@
+{
+  "font": "Kridhamardawa (Regular, Bold), KHP Kridhamardawa, Karaton Ngayogyakarta Hadiningrat, 2020",
+  "sumber": "Petunjuk Teknis Font Kridhamardawa, hlm. 2-14",
+  "catatan": "Field 'karakter' adalah karakter ASCII yang dihasilkan tombol di font. Huruf tanpa Shift = huruf kecil; dengan Shift = huruf besar atau simbol shift. Entri dengan 'urutan' adalah sekuens dua tombol.",
+  "tombol": [
+    {
+      "tombol": "[Q]",
+      "karakter": "q",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "1 oktaf rendah",
+      "keterangan": "titik bawah",
+      "hlm": 3
+    },
+    {
+      "tombol": "[W]",
+      "karakter": "w",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "2 oktaf rendah",
+      "keterangan": "titik bawah",
+      "hlm": 3
+    },
+    {
+      "tombol": "[E]",
+      "karakter": "e",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "3 oktaf rendah",
+      "keterangan": "titik bawah",
+      "hlm": 3
+    },
+    {
+      "tombol": "[R]",
+      "karakter": "r",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "4 oktaf rendah",
+      "keterangan": "titik bawah",
+      "hlm": 3
+    },
+    {
+      "tombol": "[T]",
+      "karakter": "t",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "5 oktaf rendah",
+      "keterangan": "titik bawah",
+      "hlm": 3
+    },
+    {
+      "tombol": "[Y]",
+      "karakter": "y",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "6 oktaf rendah",
+      "keterangan": "titik bawah",
+      "hlm": 3
+    },
+    {
+      "tombol": "[U]",
+      "karakter": "u",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "7 oktaf rendah",
+      "keterangan": "titik bawah",
+      "hlm": 3
+    },
+    {
+      "tombol": "[1]",
+      "karakter": "1",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "1 oktaf tengah",
+      "hlm": 3
+    },
+    {
+      "tombol": "[2]",
+      "karakter": "2",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "2 oktaf tengah",
+      "hlm": 3
+    },
+    {
+      "tombol": "[3]",
+      "karakter": "3",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "3 oktaf tengah",
+      "hlm": 3
+    },
+    {
+      "tombol": "[4]",
+      "karakter": "4",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "4 oktaf tengah",
+      "hlm": 3
+    },
+    {
+      "tombol": "[5]",
+      "karakter": "5",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "5 oktaf tengah",
+      "hlm": 3
+    },
+    {
+      "tombol": "[6]",
+      "karakter": "6",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "6 oktaf tengah",
+      "hlm": 3
+    },
+    {
+      "tombol": "[7]",
+      "karakter": "7",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "7 oktaf tengah",
+      "hlm": 3
+    },
+    {
+      "tombol": "[.]",
+      "karakter": ".",
+      "shift": false,
+      "kategori": "nada",
+      "nama": "istirahat / titik (•)",
+      "keterangan": "nada oktaf tengah berupa titik",
+      "hlm": 3
+    },
+    {
+      "tombol": "[Shift][1]",
+      "karakter": "!",
+      "shift": true,
+      "kategori": "nada",
+      "nama": "1 oktaf tinggi",
+      "keterangan": "titik atas",
+      "hlm": 3
+    },
+    {
+      "tombol": "[Shift][2]",
+      "karakter": "@",
+      "shift": true,
+      "kategori": "nada",
+      "nama": "2 oktaf tinggi",
+      "keterangan": "titik atas",
+      "hlm": 3
+    },
+    {
+      "tombol": "[Shift][3]",
+      "karakter": "#",
+      "shift": true,
+      "kategori": "nada",
+      "nama": "3 oktaf tinggi",
+      "keterangan": "titik atas",
+      "hlm": 3
+    },
+    {
+      "tombol": "[Shift][4]",
+      "karakter": "$",
+      "shift": true,
+      "kategori": "nada",
+      "nama": "4 oktaf tinggi",
+      "keterangan": "titik atas",
+      "hlm": 3
+    },
+    {
+      "tombol": "[Shift][5]",
+      "karakter": "%",
+      "shift": true,
+      "kategori": "nada",
+      "nama": "5 oktaf tinggi",
+      "keterangan": "titik atas",
+      "hlm": 3
+    },
+    {
+      "tombol": "[Shift][6]",
+      "karakter": "^",
+      "shift": true,
+      "kategori": "nada",
+      "nama": "6 oktaf tinggi",
+      "keterangan": "titik atas",
+      "hlm": 3
+    },
+    {
+      "tombol": "[Shift][7]",
+      "karakter": "&",
+      "shift": true,
+      "kategori": "nada",
+      "nama": "7 oktaf tinggi",
+      "keterangan": "titik atas",
+      "hlm": 3
+    },
+    {
+      "tombol": "[8] [7]",
+      "urutan": [
+        "8",
+        "7"
+      ],
+      "kategori": "nada",
+      "nama": "7 oktaf rendah (alternatif)",
+      "keterangan": "sekuens dua tombol; belum diverifikasi di render",
+      "hlm": 3
+    },
+    {
+      "tombol": "[9][7]",
+      "urutan": [
+        "9",
+        "7"
+      ],
+      "kategori": "nada",
+      "nama": "7 oktaf tinggi (alternatif, titik ganda)",
+      "keterangan": "sekuens dua tombol; belum diverifikasi di render",
+      "hlm": 3
+    },
+    {
+      "tombol": "[N]",
+      "karakter": "n",
+      "shift": false,
+      "kategori": "kolotomik",
+      "nama": "kenong",
+      "hlm": 4
+    },
+    {
+      "tombol": "[P]",
+      "karakter": "p",
+      "shift": false,
+      "kategori": "kolotomik",
+      "nama": "kempul",
+      "hlm": 4
+    },
+    {
+      "tombol": "[N][P]",
+      "urutan": [
+        "n",
+        "p"
+      ],
+      "kategori": "kolotomik",
+      "nama": "kempul kenong",
+      "hlm": 4
+    },
+    {
+      "tombol": "[=]",
+      "karakter": "=",
+      "shift": false,
+      "kategori": "kolotomik",
+      "nama": "kethuk",
+      "hlm": 4
+    },
+    {
+      "tombol": "[-]",
+      "karakter": "-",
+      "shift": false,
+      "kategori": "kolotomik",
+      "nama": "kempyang",
+      "hlm": 4
+    },
+    {
+      "tombol": "[G]",
+      "karakter": "g",
+      "shift": false,
+      "kategori": "kolotomik",
+      "nama": "gong hageng",
+      "hlm": 4
+    },
+    {
+      "tombol": "[Shift][0]",
+      "karakter": ")",
+      "shift": true,
+      "kategori": "kolotomik",
+      "nama": "gong suwukan (varian 1)",
+      "hlm": 4
+    },
+    {
+      "tombol": "[Shift][9]",
+      "karakter": "(",
+      "shift": true,
+      "kategori": "kolotomik",
+      "nama": "gong suwukan (varian 2)",
+      "keterangan": "tampil sebagai ( )",
+      "hlm": 4
+    },
+    {
+      "tombol": "[Shift][G]",
+      "karakter": "G",
+      "shift": true,
+      "kategori": "kolotomik",
+      "nama": "gong suwukan (varian 3)",
+      "hlm": 4
+    },
+    {
+      "tombol": "[Shift][=]",
+      "karakter": "+",
+      "shift": true,
+      "kategori": "kolotomik",
+      "nama": "kenong Jepang",
+      "hlm": 4
+    },
+    {
+      "tombol": "[J]",
+      "karakter": "j",
+      "shift": false,
+      "kategori": "tanda harga",
+      "nama": "tanda harga setengah ketukan",
+      "hlm": 7
+    },
+    {
+      "tombol": "[K]",
+      "karakter": "k",
+      "shift": false,
+      "kategori": "tanda harga",
+      "nama": "tanda harga seperempat ketukan",
+      "hlm": 7
+    },
+    {
+      "tombol": "[L]",
+      "karakter": "l",
+      "shift": false,
+      "kategori": "tanda harga",
+      "nama": "tanda harga seperdelapan ketukan",
+      "hlm": 7
+    },
+    {
+      "tombol": "[Z]",
+      "karakter": "z",
+      "shift": false,
+      "kategori": "vokal",
+      "nama": "lengkung buka",
+      "hlm": 7
+    },
+    {
+      "tombol": "[X]",
+      "karakter": "x",
+      "shift": false,
+      "kategori": "vokal",
+      "nama": "garis bawah",
+      "hlm": 7
+    },
+    {
+      "tombol": "[C]",
+      "karakter": "c",
+      "shift": false,
+      "kategori": "vokal",
+      "nama": "lengkung tutup",
+      "hlm": 7
+    },
+    {
+      "tombol": "[`]",
+      "karakter": "`",
+      "shift": false,
+      "kategori": "vokal",
+      "nama": "grĕgĕl",
+      "hlm": 7
+    },
+    {
+      "tombol": "[,]",
+      "karakter": ",",
+      "shift": false,
+      "kategori": "vokal",
+      "nama": "jeda untuk notasi vokal",
+      "hlm": 7
+    },
+    {
+      "tombol": "[Shift][/]",
+      "karakter": "?",
+      "shift": true,
+      "kategori": "rebab",
+      "nama": "kosok maju",
+      "hlm": 9
+    },
+    {
+      "tombol": "[Shift][\\]",
+      "karakter": "|",
+      "shift": true,
+      "kategori": "rebab",
+      "nama": "kosok mundur",
+      "hlm": 9
+    },
+    {
+      "tombol": "[']",
+      "karakter": "'",
+      "shift": false,
+      "kategori": "kendhang",
+      "nama": "dlang / blang",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][B]",
+      "karakter": "B",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "dhěn",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][C]",
+      "karakter": "C",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "dhah (kĕndhang agĕng)",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][X]",
+      "karakter": "X",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "dhang / dhah (kĕndhang kalìh)",
+      "hlm": 12
+    },
+    {
+      "tombol": "[V]",
+      "karakter": "v",
+      "shift": false,
+      "kategori": "kendhang",
+      "nama": "dhět",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][N]",
+      "karakter": "N",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "dlòng",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][K]",
+      "karakter": "K",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "kět",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][M]",
+      "karakter": "M",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "krět",
+      "hlm": 12
+    },
+    {
+      "tombol": "[;]",
+      "karakter": ";",
+      "shift": false,
+      "kategori": "kendhang",
+      "nama": "lang",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][L]",
+      "karakter": "L",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "lung",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][I]",
+      "karakter": "I",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "tak",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][O]",
+      "karakter": "O",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "tòng",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][Z]",
+      "karakter": "Z",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "tòk",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][]]",
+      "karakter": "}",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "tĕg",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][P]",
+      "karakter": "P",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "thung",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][J]",
+      "karakter": "J",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "tlung / trung",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][A]",
+      "karakter": "A",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "trang / tlang",
+      "hlm": 12
+    },
+    {
+      "tombol": "[Shift][;]",
+      "karakter": ":",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "tlòng / tròng",
+      "hlm": 12
+    },
+    {
+      "tombol": "[B]",
+      "karakter": "b",
+      "shift": false,
+      "kategori": "kendhang",
+      "nama": "tlòk",
+      "hlm": 13
+    },
+    {
+      "tombol": "[Shift][S]",
+      "karakter": "S",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "sut",
+      "hlm": 13
+    },
+    {
+      "tombol": "[Shift][8]",
+      "karakter": "*",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "hut",
+      "hlm": 13
+    },
+    {
+      "tombol": "[Shift][H]",
+      "karakter": "H",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "hĕn",
+      "hlm": 13
+    },
+    {
+      "tombol": "[Shift][[]",
+      "karakter": "{",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "ndak / ndag",
+      "hlm": 13
+    },
+    {
+      "tombol": "[Shift][-]",
+      "karakter": "_",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "ndòng",
+      "hlm": 13
+    },
+    {
+      "tombol": "[Shift][D]",
+      "karakter": "D",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "ndang",
+      "hlm": 13
+    },
+    {
+      "tombol": "[M]",
+      "karakter": "m",
+      "shift": false,
+      "kategori": "kendhang",
+      "nama": "ndout / ndòt",
+      "hlm": 13
+    },
+    {
+      "tombol": "[Shift][V]",
+      "karakter": "V",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "dlòk / ndlòk",
+      "hlm": 13
+    },
+    {
+      "tombol": "[Shift][']",
+      "karakter": "\"",
+      "shift": true,
+      "kategori": "kendhang",
+      "nama": "plak",
+      "hlm": 13
+    },
+    {
+      "tombol": "[O]",
+      "karakter": "o",
+      "shift": false,
+      "kategori": "lain-lain",
+      "nama": "kembali ke tanda",
+      "hlm": 13
+    },
+    {
+      "tombol": "[D]",
+      "karakter": "d",
+      "shift": false,
+      "kategori": "lain-lain",
+      "nama": "diperlambat",
+      "hlm": 13
+    },
+    {
+      "tombol": "[H]",
+      "karakter": "h",
+      "shift": false,
+      "kategori": "lain-lain",
+      "nama": "dipercepat",
+      "hlm": 13
+    },
+    {
+      "tombol": "[I]",
+      "karakter": "i",
+      "shift": false,
+      "kategori": "lain-lain",
+      "nama": "garis pemisah notasi (gĕndèr, bonang, gambang, sitèr)",
+      "hlm": 13
+    },
+    {
+      "tombol": "[Shift][,]",
+      "karakter": "<",
+      "shift": true,
+      "kategori": "lain-lain",
+      "nama": "menuju ke",
+      "hlm": 13
+    },
+    {
+      "tombol": "[Shift][.]",
+      "karakter": ">",
+      "shift": true,
+      "kategori": "lain-lain",
+      "nama": "menuju ke alternatif notasi",
+      "hlm": 13
+    },
+    {
+      "tombol": "[ [ ]",
+      "karakter": "[",
+      "shift": false,
+      "kategori": "lain-lain",
+      "nama": "tanda pengulangan buka",
+      "hlm": 14
+    },
+    {
+      "tombol": "[ ] ]",
+      "karakter": "]",
+      "shift": false,
+      "kategori": "lain-lain",
+      "nama": "tanda pengulangan tutup",
+      "hlm": 14
+    },
+    {
+      "tombol": "[A]",
+      "karakter": "a",
+      "shift": false,
+      "kategori": "lain-lain",
+      "nama": "andhĕgan",
+      "hlm": 14
+    },
+    {
+      "tombol": "[S]",
+      "karakter": "s",
+      "shift": false,
+      "kategori": "lain-lain",
+      "nama": "wiwitan",
+      "hlm": 14
+    },
+    {
+      "tombol": "[Shift][`]",
+      "karakter": "~",
+      "shift": true,
+      "kategori": "lain-lain",
+      "nama": "gĕtĕr / nitìr",
+      "hlm": 14
+    },
+    {
+      "tombol": "[F]",
+      "karakter": "f",
+      "shift": false,
+      "kategori": "lain-lain",
+      "nama": "suwùk",
+      "hlm": 14
+    }
+  ]
+}

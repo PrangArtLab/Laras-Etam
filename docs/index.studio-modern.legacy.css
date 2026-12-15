@@ -1,0 +1,183 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Token desain Studio Modern (Terang: Alabaster & Obsidian + Emas; Gelap: Obsidian Hangat) */
+:root {
+  --bg: #F5F7FA;
+  --surface: #FFFFFF;
+  --surface-2: #EEF1F6;
+  --text: #0F172A;
+  --text-muted: #526075;
+  --primary: #18181B;
+  --accent: #B45309;
+  --border: #E2E6EE;
+  --success: #15803D;
+  --warning: #B45309;
+  --danger: #DC2626;
+}
+
+.dark {
+  --bg: #11100E;
+  --surface: #1A1815;
+  --surface-2: #25211D;
+  --text: #F3EFE8;
+  --text-muted: #AEA598;
+  --primary: #E2A875;
+  --accent: #E8C170;
+  --border: #322D27;
+  --success: #7CC79A;
+  --warning: #F0C070;
+  --danger: #F08A80;
+}
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    -webkit-tap-highlight-color: transparent;
+    text-size-adjust: 100%;
+  }
+
+  html.dark body {
+    letter-spacing: 0.01em;
+  }
+
+  button,
+  a,
+  select,
+  input {
+    touch-action: manipulation;
+  }
+
+  .pt-safe {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .px-safe {
+    padding-left: env(safe-area-inset-left, 0px);
+    padding-right: env(safe-area-inset-right, 0px);
+  }
+
+  .font-display {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-kridhamardawa {
+    font-family: "Kridhamardawa", "Plus Jakarta Sans", sans-serif;
+    font-kerning: none;
+    text-transform: none;
+    line-height: 1.15;
+    --km-liga: 0;
+    --km-ss01: 0;
+    --km-ss02: 0;
+    font-feature-settings:
+      "liga" var(--km-liga),
+      "clig" var(--km-liga),
+      "dlig" var(--km-liga),
+      "ss01" var(--km-ss01),
+      "ss02" var(--km-ss02);
+  }
+
+  .kridhamardawa-liga {
+    font-variant-ligatures: common-ligatures discretionary-ligatures;
+    --km-liga: 1;
+  }
+
+  .kridhamardawa-ss02 {
+    --km-ss02: 1;
+  }
+
+  .kridhamardawa-ss01 {
+    --km-ss01: 1;
+  }
+
+  /* Plèsèdan CSS superskrip (v3 fontVerification & U17) */
+  .plesedan-sup {
+    vertical-align: super;
+    font-size: 0.6em;
+    line-height: 0;
+    margin-left: 1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Aturan cetak PDF margin 15mm (F10.1 & F10.6) */
+@page {
+  size: A4 portrait;
+  margin: 15mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    transform: none !important;
+  }
+
+  .print-bw,
+  .print-bw * {
+    color: #000000 !important;
+    background-color: transparent !important;
+    border-color: #3f3f46 !important;
+  }
+
+  .print-page-break {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .print-footer {
+    display: flex !important;
+    border-top: 1px solid #a1a1aa;
+    padding-top: 6px;
+    margin-top: 20px;
+    font-size: 8pt;
+    color: #27272a !important;
+  }
+
+  .avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
